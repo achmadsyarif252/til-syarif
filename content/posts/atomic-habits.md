@@ -150,3 +150,15 @@ Rumus Menghilangkan kebiasaan buruk :
 3. jadikan sulit
 4. jadikan tidak memuaskan
 
+
+=============
+Paradoks sorites bicara tentang pengaruh aksi kecil ketika diulang cukup sering. salah satu rumusan paradoks itu adalah sebagai berikut : dapatkah sebuah koin menjadikan seseorang kaya ? Bila kita memberi seseorang setumpuk koin bernilai 1000 rupiah, kita tidak bisa mengatakan orang itu kaya. namun gimana jika kita menambah setumpuk lagi ? setumpuk lagi dan lagi ? terus seperti itu pada akhirnya kita harus mengakui bahwa tak seorang pun dapat menjadi kaya kecuali koin dapat menjadikanya demikian.
+
+Kita bisa katakan hal yg sama untuk atomic habits, dapatkah perubahan yang sangat ekcil mengubah hidup kita ? mustahil kita akan mengiyakanya. namun gimana kalau kita menambhakan satu lagi ? dan satu lagi ? dan satu lagi ? pada suatu ketika kita harus mengakui bahwa hidup kita berubah berkat satu perubahan kecil 
+
+Yang dipandang penting dalam perubahan perilaku bukajnlah satu persen perbaikan tunggal melainkan RIBUAN PERBAIKAN seperti itu. sekumpulan atomic habits yang saling bertumpuk yang belakangan masing2 menjadi unut dasar dalam sistem keseluruhan yang penting.
+
+Bagaimanapun, sedikit demi sedikit ketika kita terus menambahkan selapis perubahan kecil ke atas yang sudah ada, timbangan hidup mulai berubah. tiap perbaikan seperti menambahkan sebutir pasir ke sisi positif pada timbangan, pelan pelan bergerak ke arah yang menguntungkan kita. akhirnya bila kita konsisten kita akan meraih tipping point. tiba tiba, mempertahankan kebiasaan baik menjadi terasa mudah. bobot sistm bekerja bagi kita, bukan melawan kita.
+
+tiap orang oarng hebat peraih emas olimpiada,seniman peraih pengharagaan,dokter komedian mahsyur menggunakan ilmu kebiasaan2 kecil untuk menguasai keahlian mereka dan mengangkat mereka ke posisi puncak bidang masing2. mereka telah menghadapi lingkungan yang berbeda, tapi akhirnya maju dengan cara yang sama : melalui KOMITMEN untuk meraih perbaikan2 sangat kecil secara berkelanjutan, dan tanpa kenal lelah.
+
