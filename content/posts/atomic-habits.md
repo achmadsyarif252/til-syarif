@@ -162,3 +162,7 @@ Bagaimanapun, sedikit demi sedikit ketika kita terus menambahkan selapis perubah
 
 tiap orang oarng hebat peraih emas olimpiada,seniman peraih pengharagaan,dokter komedian mahsyur menggunakan ilmu kebiasaan2 kecil untuk menguasai keahlian mereka dan mengangkat mereka ke posisi puncak bidang masing2. mereka telah menghadapi lingkungan yang berbeda, tapi akhirnya maju dengan cara yang sama : melalui KOMITMEN untuk meraih perbaikan2 sangat kecil secara berkelanjutan, dan tanpa kenal lelah.
 
+Cara bangkit ketika habit ter reset
+
+Manusia bukan mahluk yang sempurna dan tidak mungkin sempurna, kita mencoba menjalankan habit kita setiap hari tapi ada kalanya situasi darurat muncul dalam hidup yg membuat kita nge skip kebiasaan yg sedang dibangung itu entah karna perjalanan dinas,sakit dll. kuncinya adalah jangan skip 2x, pertama adalah kesalahan tapi jangan lakukan bolos habit 2x, skip habit yg kedua itulah yg akan membuat habit baru (stop habit itu).
+
