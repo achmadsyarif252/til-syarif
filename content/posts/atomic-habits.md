@@ -166,3 +166,11 @@ Cara bangkit ketika habit ter reset
 
 Manusia bukan mahluk yang sempurna dan tidak mungkin sempurna, kita mencoba menjalankan habit kita setiap hari tapi ada kalanya situasi darurat muncul dalam hidup yg membuat kita nge skip kebiasaan yg sedang dibangung itu entah karna perjalanan dinas,sakit dll. kuncinya adalah jangan skip 2x, pertama adalah kesalahan tapi jangan lakukan bolos habit 2x, skip habit yg kedua itulah yg akan membuat habit baru (stop habit itu).
 
+Berapa lama waktu yang diperlukan untuk membentuk sebuah kebiasaan ?
+
+Suatu perilaku dikatakan sebagai kebiasaan apabaila kegiatan tersebut sudah tidak memerlukan banyak usaha dari otak kita dengan kata lain otomatis atau semi otomatis, semakin efisien otak kita dalam melakukan suatu aktivitas tanpa membuang banyak energi dalam otak.
+Kegiatan yang kita lakukan itu memiliki dampak fisik yang nyata ke otak, semakin sering kita melakukan suatu tindakan secara berulang area tersebut akan saling terhubung neuronya, disebut sebagai teori hubb. dimana aktivitas neuron yang saling berkaitan akan menjadi saling menguatkan
+
+Seorang ahli maetmatika memiliki area gray matter yang lebih besar yang mana berperan dalam kalkulasi, sedangkan penelitian pada sopir taxi di london menunjukan bahwa mereka memilik area hipocampus yang lebih besar dibandingkan orang pada umumnya, hipcomapus ini berperan penting untuk spasial pengenalan ruang, namun ketika supir taxi tersebut pensiun area hipocampus tersebut juga kembali ke ukuran semua atau mengecil hal ini menunjukkan bahwa otak kita sama seperti otot pada tubuh kita yang lain semkain sering dipakai atau digunakan akan semakin kuat.
+
+Intinya untuk menyandikan sebuah kebiasaan itu adalah perulangan, kegiatan yang dilakukan berulang kali dalam waktu lama akan berpootensi menjadi kebiasaan.
