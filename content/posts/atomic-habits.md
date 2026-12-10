@@ -174,3 +174,8 @@ Kegiatan yang kita lakukan itu memiliki dampak fisik yang nyata ke otak, semakin
 Seorang ahli maetmatika memiliki area gray matter yang lebih besar yang mana berperan dalam kalkulasi, sedangkan penelitian pada sopir taxi di london menunjukan bahwa mereka memilik area hipocampus yang lebih besar dibandingkan orang pada umumnya, hipcomapus ini berperan penting untuk spasial pengenalan ruang, namun ketika supir taxi tersebut pensiun area hipocampus tersebut juga kembali ke ukuran semua atau mengecil hal ini menunjukkan bahwa otak kita sama seperti otot pada tubuh kita yang lain semkain sering dipakai atau digunakan akan semakin kuat.
 
 Intinya untuk menyandikan sebuah kebiasaan itu adalah perulangan, kegiatan yang dilakukan berulang kali dalam waktu lama akan berpootensi menjadi kebiasaan.
+
+Aturan 2 Menit
+kita tahu bahwa memulai sesuatu secara perlahan dimulai dari kecil adalah hal yang bagus, namun saat kita ingin memulai kebiasaan mudah bagi kita untuk memulai terlalu besar, maksudnya begini, di awal kita pasti punya suatu gairah memulai suatu kebiasaan dengan melakukan banyak hal dalam waktu singkat, yang mana dalam jangka panjang itu akan membaut bensin kita habis
+
+gagasan utama dari aturan 2 menit adalah mulai dengan sangat mudah dan singkat, alih2 kita ingin membaca buku sebelum tidur ganti aja dengan membaca 1 halamn buku , memang setelahnya akan lebih menantang barangkali tapi di 2 menit pertama buat habit tersebut sangat mudah untuk dilakukan.
