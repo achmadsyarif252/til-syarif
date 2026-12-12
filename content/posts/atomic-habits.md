@@ -179,3 +179,18 @@ Aturan 2 Menit
 kita tahu bahwa memulai sesuatu secara perlahan dimulai dari kecil adalah hal yang bagus, namun saat kita ingin memulai kebiasaan mudah bagi kita untuk memulai terlalu besar, maksudnya begini, di awal kita pasti punya suatu gairah memulai suatu kebiasaan dengan melakukan banyak hal dalam waktu singkat, yang mana dalam jangka panjang itu akan membaut bensin kita habis
 
 gagasan utama dari aturan 2 menit adalah mulai dengan sangat mudah dan singkat, alih2 kita ingin membaca buku sebelum tidur ganti aja dengan membaca 1 halamn buku , memang setelahnya akan lebih menantang barangkali tapi di 2 menit pertama buat habit tersebut sangat mudah untuk dilakukan.
+
+===
+Kita merasa kesulita mengubah kebiasan kita umumnya karna 2 hal yaitu kita salah sasaran apa yg ingin kita ubah dan kedua adalah cara kita keliru dalam upaya untuk membentuk kebiasaan
+
+ada 3 lapisan perubahan dalam pembentukan kebiasaan yaitu hasil,proses,identitas
+
+lapisan hasil artinya kita membuat sasaran atau target hasil dari kebiasan kita misal menjadi langsing,membentuk otot, menerbitkan buku, contribute open source dll
+
+lapisan kedua yaitu terkait proses : lapisan ini terkait dengan mengubah kebiasaan dan sistem : misal merapikan meja kerja untuk aliran kerja yang lebih baik, mengembangkan latihan meditas , menerapkan rutinitas baru di tempat olahraga
+
+lapisan ketiga terkait identitas : mengubah keyakinan dan pandangan kita tentang dunia, citra diri kita, perilaku kita terhadp diri sendiri dan orang lain. 
+
+hasil adalah terkait apa yg kita dapatkan, proses terkait apa yg kita lakukan dan identitas terkait dengan apa yang kita yakini. ini bukan tentang lapisan mana yang lebih baik dari yang lain . semua tingkat perubahan berguna dengan caranya sendiri. banyak orang memulai proses mengubah kebiasaan dengan berfokus pada apa yang inigin mereka raih, ini mengantar kita ke kebiasaan berbasis hasil. alternatifnya adalah kita membangun kebiasan berbasis identitas. dengan pendekatan itu kita mulai befokus pada kita ingin menjadi sosok seperti apa.
+
+contoh perubahan hasil kita ingin baca buku 1 halaman sebelum tidur kalau berbasis identitas bisa begini " saya adalah orang yg meluangkan waktu untuk membaca"
