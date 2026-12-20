@@ -14,6 +14,18 @@ theme = "PaperMod"
   ShowReadingTime = true
   ShowTags = true
 
+[params.fuseOpts]
+  isCaseSensitive = false
+  shouldSort = true
+  location = 0
+  distance = 1000
+  threshold = 0.4
+  minMatchCharLength = 2
+  keys = ["title", "permalink", "summary", "content"]
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
 [taxonomies]
   tag = "tags"
 
@@ -21,6 +33,11 @@ theme = "PaperMod"
   name = "Blog"
   url = "/posts/"
   weight = 10
+
+[[menu.main]]
+  name = "Search"
+  url = "/search/"
+  weight = 15
 
 [[menu.main]]
   name = "About Me"
