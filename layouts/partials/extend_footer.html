@@ -1,0 +1,62 @@
+{{- /* Banner "Masih ingat?": satu catatan lama secara acak di halaman utama. */ -}}
+{{- if .IsHome }}
+{{- $items := slice }}
+{{- range where site.RegularPages "Section" "posts" }}
+  {{- $teks := .Plain | htmlUnescape | strings.TrimSpace }}
+  {{- if $teks }}
+    {{- $items = $items | append (dict "u" .RelPermalink "j" .Title "t" ($teks | truncate 220 | htmlUnescape) "d" (.Date.Format "02-01-2006")) }}
+  {{- end }}
+{{- end }}
+{{- $data := resources.FromString "ingat.json" ($items | jsonify) | fingerprint }}
+<script>
+(function () {
+  const home = document.querySelector('.home-info');
+  if (!home) return;
+
+  const KEY = 'ingat-sudah-tampil';
+  const box = document.createElement('aside');
+  box.className = 'ingat';
+  box.innerHTML =
+    '<div class="ingat-atas"><span>💡 Masih ingat?</span>' +
+    '<button type="button">Acak lagi</button></div>' +
+    '<a class="ingat-isi"><strong></strong><p></p><small></small></a>';
+  home.after(box);
+
+  const bacaRiwayat = () => {
+    try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; }
+  };
+  const simpanRiwayat = (r) => {
+    try { localStorage.setItem(KEY, JSON.stringify(r)); } catch (e) {}
+  };
+
+  fetch('{{ $data.RelPermalink }}')
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then((semua) => {
+      let riwayat = bacaRiwayat();
+
+      function tampilkan() {
+        // Catatan yang sudah muncul tidak diulang sampai semuanya kebagian.
+        let sisa = semua.filter((p) => !riwayat.includes(p.u));
+        if (!sisa.length) {
+          const terakhir = riwayat[riwayat.length - 1];
+          riwayat = [];
+          sisa = semua.filter((p) => p.u !== terakhir);
+        }
+        const p = sisa[Math.floor(Math.random() * sisa.length)];
+        if (!p) { box.remove(); return; }
+        riwayat.push(p.u);
+        simpanRiwayat(riwayat);
+
+        box.querySelector('a').href = p.u;
+        box.querySelector('strong').textContent = p.j;
+        box.querySelector('p').textContent = p.t;
+        box.querySelector('small').textContent = 'Ditulis ' + p.d + ' · baca lengkapnya →';
+      }
+
+      box.querySelector('button').addEventListener('click', tampilkan);
+      tampilkan();
+    })
+    .catch(() => box.remove());
+})();
+</script>
+{{- end }}

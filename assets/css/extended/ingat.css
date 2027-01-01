@@ -1,0 +1,48 @@
+.ingat {
+  min-height: 170px;
+  margin-bottom: var(--gap);
+  padding: 16px var(--gap);
+  background: var(--entry);
+  border: 1px solid var(--border);
+  border-left: 4px solid #f59e0b;
+  border-radius: var(--radius);
+}
+
+.ingat-atas {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  color: var(--secondary);
+  font-size: 14px;
+}
+
+.ingat-atas button {
+  padding: 4px 12px;
+  color: var(--primary);
+  background: var(--code-bg);
+  border-radius: var(--radius);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.ingat-isi {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.ingat-isi strong {
+  color: var(--primary);
+  font-size: 18px;
+}
+
+.ingat-isi p {
+  margin: 4px 0 8px;
+  color: var(--content);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.ingat-isi small {
+  color: var(--secondary);
+}
